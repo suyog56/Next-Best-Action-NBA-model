@@ -1,0 +1,34 @@
+Next Best Action - Model Report
+==================================================
+Dataset rows: 1249
+
+Model metrics (evaluated on test set):
+
+Model: logistic
+  accuracy: 1.0000
+  precision: 1.0000
+  recall: 1.0000
+  f1: 1.0000
+  roc_auc: 1.0000
+
+Model: random_forest
+  accuracy: 1.0000
+  precision: 1.0000
+  recall: 1.0000
+  f1: 1.0000
+  roc_auc: 1.0000
+
+Model: xgboost
+  accuracy: 1.0000
+  precision: 1.0000
+  recall: 1.0000
+  f1: 1.0000
+  roc_auc: 1.0000
+
+Selected best model: logistic
+Best model metrics:
+  accuracy: 1.0000
+  precision: 1.0000
+  recall: 1.0000
+  f1: 1.0000
+  roc_auc: 1.0000

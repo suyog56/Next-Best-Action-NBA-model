@@ -1,0 +1,124 @@
+Customer_ID,Churn_Segment,Recommended_Product,Expected_Conversion_Rate,predicted_churn_probability
+2,Low_Engagement,Personalized Offers via App,0.4,0.8654010556288125
+4,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.994772249156941
+5,Low_Engagement,Personalized Offers via App,0.4,0.9403305422840265
+7,Low_Engagement,Personalized Offers via App,0.4,0.9919057068199633
+8,Low_Engagement,Personalized Offers via App,0.4,0.7987272389905052
+9,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9961171276656038
+10,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.9904672302263225
+12,Low_Engagement,Personalized Offers via App,0.4,0.9690397474156609
+13,Low_Engagement,Personalized Offers via App,0.4,0.8778832938717372
+16,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9952465935836093
+17,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.9304670105794534
+18,Low_Engagement,Personalized Offers via App,0.4,0.9851690400144413
+24,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9960653469275873
+27,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.9289522627929441
+29,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9932734201953166
+32,Low_Engagement,Personalized Offers via App,0.4,0.8275619080871942
+33,Low_Engagement,Personalized Offers via App,0.4,0.9849201212007288
+34,Low_Engagement,Personalized Offers via App,0.4,0.9382819562427577
+36,Low_Engagement,Personalized Offers via App,0.4,0.968254329341676
+37,Low_Engagement,Personalized Offers via App,0.4,0.8073651385282282
+40,Low_Engagement,Personalized Offers via App,0.4,0.872110659455489
+41,Low_Engagement,Personalized Offers via App,0.4,0.7954752575415681
+43,Low_Engagement,Personalized Offers via App,0.4,0.8052737716591222
+45,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9961771151420411
+48,Low_Engagement,Personalized Offers via App,0.4,0.8100615104041338
+53,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9958933452374512
+57,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.993482687508854
+58,Low_Engagement,Personalized Offers via App,0.4,0.88703568049376
+60,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.994411351730125
+62,High_Value_At_Risk,Premium Relationship Manager + Loyalty,0.7,0.9525541216165481
+68,Low_Engagement,Personalized Offers via App,0.4,0.8677391157027792
+70,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.9892055830786531
+73,Low_Engagement,Personalized Offers via App,0.4,0.8559556747878505
+74,Low_Engagement,Personalized Offers via App,0.4,0.8984416928591291
+75,High_Value_At_Risk,Premium Relationship Manager + Loyalty,0.7,0.9646842574705932
+76,Low_Engagement,Personalized Offers via App,0.4,0.9873562674624053
+77,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9943199988033191
+80,Low_Engagement,Personalized Offers via App,0.4,0.9867248231874787
+86,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9960963626571567
+88,Low_Engagement,Personalized Offers via App,0.4,0.9809167866553465
+89,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9952161128402605
+90,Low_Engagement,Personalized Offers via App,0.4,0.9767890378469267
+95,Low_Engagement,Personalized Offers via App,0.4,0.9354512219347578
+97,High_Credit_Usage,Debt Restructuring Offer,0.55,0.9749045633951492
+98,Low_Engagement,Personalized Offers via App,0.4,0.8370589786103386
+99,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9928729217110595
+100,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.993661819317348
+101,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.8842532052810382
+104,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.995453976579413
+107,Low_Engagement,Personalized Offers via App,0.4,0.9579437874955696
+108,Low_Engagement,Personalized Offers via App,0.4,0.9207700360650046
+109,Low_Engagement,Personalized Offers via App,0.4,0.5911608035661512
+111,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.995856964265936
+114,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9967233351699243
+115,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9927878345128691
+118,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9956913604159879
+121,Low_Engagement,Personalized Offers via App,0.4,0.9890613873358515
+123,Low_Engagement,Personalized Offers via App,0.4,0.9905606636850193
+125,Low_Engagement,Personalized Offers via App,0.4,0.7860991209020602
+126,Low_Engagement,Personalized Offers via App,0.4,0.6649250905000471
+129,Low_Engagement,Personalized Offers via App,0.4,0.7675139304706019
+133,Low_Engagement,Personalized Offers via App,0.4,0.9627505816265239
+134,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.9702348892035759
+135,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9954569284202337
+137,Low_Engagement,Personalized Offers via App,0.4,0.8978482452432104
+138,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.8144645342345515
+139,Low_Engagement,Personalized Offers via App,0.4,0.836013403967891
+141,Low_Engagement,Personalized Offers via App,0.4,0.8450333279941659
+142,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.9882643493176175
+144,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.9735582346917978
+145,Low_Engagement,Personalized Offers via App,0.4,0.9103959512911124
+147,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9971335332964127
+152,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9963048806255917
+153,Low_Engagement,Personalized Offers via App,0.4,0.9418623305973177
+154,Low_Engagement,Personalized Offers via App,0.4,0.8193315915536978
+157,High_Value_At_Risk,Premium Relationship Manager + Loyalty,0.7,0.9894212883844041
+158,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.8328215710781126
+160,Low_Engagement,Personalized Offers via App,0.4,0.95417059173193
+161,Low_Engagement,Personalized Offers via App,0.4,0.8371767503031041
+162,Low_Engagement,Personalized Offers via App,0.4,0.9451425209880663
+165,Low_Engagement,Personalized Offers via App,0.4,0.6799215789141374
+166,Low_Engagement,Personalized Offers via App,0.4,0.8698305513399246
+172,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9960840491550749
+173,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.8669273545803797
+174,Low_Engagement,Personalized Offers via App,0.4,0.5932233915140132
+175,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.993730750782623
+176,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.7155265505322582
+177,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9964180206308628
+178,Low_Engagement,Personalized Offers via App,0.4,0.9527122178719835
+180,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.993576543922586
+181,Low_Engagement,Personalized Offers via App,0.4,0.9868961221167518
+183,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9923176283394651
+189,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9947407148610969
+190,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.6876305527081782
+191,Low_Engagement,Personalized Offers via App,0.4,0.754641506407613
+192,Low_Engagement,Personalized Offers via App,0.4,0.6662963391498202
+193,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9956828507775618
+198,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9844972739469263
+200,High_Value_At_Risk,Premium Relationship Manager + Loyalty,0.7,0.9720904630885397
+201,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.6732644445705175
+202,Low_Engagement,Personalized Offers via App,0.4,0.9840821163727074
+210,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9945642450643879
+212,Low_Engagement,Personalized Offers via App,0.4,0.9125349268910471
+213,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.9662184498323412
+215,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9936989206396591
+217,Low_Engagement,Personalized Offers via App,0.4,0.9903940742891665
+218,Low_Income,Cashback Debit Card + Budget Plan,0.42,0.8365786132777296
+222,Low_Engagement,Personalized Offers via App,0.4,0.9910552763323349
+223,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9935242083811046
+226,Low_Engagement,Personalized Offers via App,0.4,0.8218419988787077
+227,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9964640445393113
+229,Low_Engagement,Personalized Offers via App,0.4,0.9732879094009286
+230,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9963428452819668
+232,Low_Engagement,Personalized Offers via App,0.4,0.9917752871346656
+233,Low_Engagement,Personalized Offers via App,0.4,0.8740802760503258
+236,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9966850796993321
+240,Low_Engagement,Personalized Offers via App,0.4,0.9582380934959307
+244,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9946558872204018
+246,High_Value_At_Risk,Premium Relationship Manager + Loyalty,0.7,0.9857317791531739
+247,Low_Engagement,Personalized Offers via App,0.4,0.9907261845036472
+248,Low_Engagement,Personalized Offers via App,0.4,0.9552126007678943
+249,Dormant_Account,Reactivation Bonus + Fee Waiver,0.45,0.9945790850744306
+250,Low_Engagement,Personalized Offers via App,0.4,0.989821450108986
