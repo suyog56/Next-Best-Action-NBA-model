@@ -60,7 +60,6 @@ Customer_ID,Churn_Segment,Recommended_Product,Expected_Conversion_Rate
 
 ## **PowerPoint (Executive Storyline)**
 
-Slides could include:
 
 1. **Project Overview** – Why NBA matters for Standard Bank.
 2. **Stage 1: Classification Engine** – Process, model selection, accuracy results.
@@ -71,6 +70,6 @@ Slides could include:
 
 * A ready-to-run script.
 * A dummy CSV dataset.
-* A PPT deck you can finalize with visuals & metrics.
+* A PPT deck finalized with visuals & metrics.
 
-Would you like me to prepare all three now?
+
